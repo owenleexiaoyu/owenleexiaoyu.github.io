@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-permalink":"garden","permalink":"/garden/","noteIcon":"","updated":"2026-11-04T23:51:55.512+08:00","dg-note-properties":{}}
+{"dg-publish":true,"dg-permalink":"garden","permalink":"/garden/","noteIcon":"","updated":"2026-11-30T09:31:29.135+08:00","dg-note-properties":{}}
 ---
 
 ![obsidian-second-brain](https://img.lixiaoyu.life/blog-res/2026/07/39df5744c78630a1d5d6d8a23ab6f644.png)
